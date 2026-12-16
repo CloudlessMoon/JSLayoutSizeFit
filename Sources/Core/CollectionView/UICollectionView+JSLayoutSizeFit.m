@@ -44,7 +44,7 @@
 }
 
 - (void)js_setFittingSize:(CGSize)size forCacheKey:(id<NSCopying>)cacheKey {
-    [self.js_fittingSizeCache setValue:[NSNumber valueWithCGSize:size] forCacheKey:cacheKey inView:self];
+    [self.js_fittingSizeCache setValue:@(size) forCacheKey:cacheKey inView:self];
 }
 
 - (CGSize)js_fittingSizeForCacheKey:(id<NSCopying>)cacheKey {
