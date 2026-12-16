@@ -10,6 +10,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
+/// 非线程安全，仅可在主线程使用
 @interface JSLayoutSizeFitCacheDictionary : NSObject <NSCopying>
 
 - (BOOL)containsKey:(id<NSCopying>)key;

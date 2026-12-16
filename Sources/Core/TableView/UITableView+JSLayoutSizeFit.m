@@ -73,9 +73,9 @@
 }
 
 - (CGFloat)js_fittingHeightForCacheKey:(id<NSCopying>)cacheKey {
-    id value = [self.js_fittingHeightCache valueForCacheKey:cacheKey inView:self];
-    if ([value isKindOfClass:NSNumber.class]) {
-        return [(NSNumber *)value doubleValue];
+    NSNumber *value = [self.js_fittingHeightCache valueForCacheKey:cacheKey inView:self];
+    if (value) {
+        return [value doubleValue];
     } else {
         return 0.0;
     }
@@ -132,8 +132,10 @@
                                cacheByKey:(nullable id<NSCopying>)key
                             configuration:(nullable void(^)(__kindof UIView *))configuration {
     CGFloat resultHeight = 0;
-    if (key != nil && [self js_containsCacheKey:key]) {
-        resultHeight = [self js_fittingHeightForCacheKey:key];
+    /// 只查一次缓存，避免 contains + get 重复查询
+    NSNumber *cachedValue = key != nil ? [self.js_fittingHeightCache valueForCacheKey:key inView:self] : nil;
+    if (cachedValue) {
+        resultHeight = [cachedValue doubleValue];
     } else {
         /// 制作/获取模板View
         __kindof UIView *templateView = [self js_makeTemplateViewIfNecessaryWithViewClass:viewClass];

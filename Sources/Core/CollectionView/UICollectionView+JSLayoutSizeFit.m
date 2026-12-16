@@ -44,13 +44,13 @@
 }
 
 - (void)js_setFittingSize:(CGSize)size forCacheKey:(id<NSCopying>)cacheKey {
-    [self.js_fittingSizeCache setValue:[NSValue valueWithCGSize:size] forCacheKey:cacheKey inView:self];
+    [self.js_fittingSizeCache setValue:[NSNumber valueWithCGSize:size] forCacheKey:cacheKey inView:self];
 }
 
 - (CGSize)js_fittingSizeForCacheKey:(id<NSCopying>)cacheKey {
-    id value = [self.js_fittingSizeCache valueForCacheKey:cacheKey inView:self];
-    if ([value isKindOfClass:NSValue.class]) {
-        return [(NSValue *)value CGSizeValue];
+    NSNumber *value = [self.js_fittingSizeCache valueForCacheKey:cacheKey inView:self];
+    if (value) {
+        return [value CGSizeValue];
     } else {
         return CGSizeZero;
     }
@@ -138,8 +138,10 @@
     NSAssert([viewClass isSubclassOfClass:UICollectionReusableView.class], @"viewClass必须为UICollectionReusableView类或者其子类");
     
     CGSize resultSize = CGSizeZero;
-    if (key != nil && [self js_containsCacheKey:key]) {
-        resultSize = [self js_fittingSizeForCacheKey:key];
+    /// 只查一次缓存，避免 contains + get 重复查询
+    NSNumber *cachedValue = key != nil ? [self.js_fittingSizeCache valueForCacheKey:key inView:self] : nil;
+    if (cachedValue) {
+        resultSize = [cachedValue CGSizeValue];
     } else {
         /// 制作/获取模板View
         __kindof UICollectionReusableView *templateView = [self js_makeTemplateViewIfNecessaryWithViewClass:viewClass];
