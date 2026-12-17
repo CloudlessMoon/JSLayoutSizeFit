@@ -7,7 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0333C7F5EF274C1BFDD941CD /* JSLayoutSizeFitCacheBuilderTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 56EF4211FAFE69E4E897B3F0 /* JSLayoutSizeFitCacheBuilderTests.m */; };
+		0B5E223CDEBD5503276F554E /* Pods_JSLayoutSizeFitExampleTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C99FAD8FF90AF84351AFC06B /* Pods_JSLayoutSizeFitExampleTests.framework */; };
+		151B4961545B22DF5E407231 /* JSLayoutSizeFitExampleTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 3DC3BEA167E18CBAC910F612 /* JSLayoutSizeFitExampleTests.m */; };
 		1D116C6C994B575454064B90 /* Pods_JSLayoutSizeFitExampleMacOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 84191C3CE2497FEB57984184 /* Pods_JSLayoutSizeFitExampleMacOS.framework */; };
+		1D903A68BFE3D16ECE5E0217 /* JSLayoutSizeFitMeasurementTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00F6E1F91A5CC405B25F3F36 /* JSLayoutSizeFitMeasurementTests.m */; };
 		7A9507E03050EE9200049A86 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A9507D73050EE9200049A86 /* Assets.xcassets */; };
 		7A9507E23050EE9200049A86 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7A9507DA3050EE9200049A86 /* LaunchScreen.storyboard */; };
 		7A9507E33050EE9200049A86 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7A9507DC3050EE9200049A86 /* Main.storyboard */; };
@@ -20,10 +24,19 @@
 		7A9507F13050EF7600049A86 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A9507D73050EE9200049A86 /* Assets.xcassets */; };
 		7A9507F23050EF7600049A86 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7A9507DA3050EE9200049A86 /* LaunchScreen.storyboard */; };
 		7A9507F33050EF7600049A86 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7A9507DC3050EE9200049A86 /* Main.storyboard */; };
+		9518AC51D28F5F73D7930523 /* JSLayoutSizeFitCacheDictionaryTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 62B8A2CD4AC98A455775D21A /* JSLayoutSizeFitCacheDictionaryTests.m */; };
+		BE5FD6E423017CA895F0A008 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A894A06E3AFF5591235EA7B6 /* Foundation.framework */; };
 		C721771B79D2B945935920FD /* Pods_JSLayoutSizeFitExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2E196B3B0FC06D972B8304E /* Pods_JSLayoutSizeFitExample.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		00F6E1F91A5CC405B25F3F36 /* JSLayoutSizeFitMeasurementTests.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = JSLayoutSizeFitMeasurementTests.m; sourceTree = "<group>"; };
+		07341E4996BA94093E9CC32A /* Pods-JSLayoutSizeFitExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JSLayoutSizeFitExampleTests.debug.xcconfig"; path = "Target Support Files/Pods-JSLayoutSizeFitExampleTests/Pods-JSLayoutSizeFitExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
+		0E5A61214AAFE9F702BA0D67 /* JSLayoutSizeFitExampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JSLayoutSizeFitExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		28F87B3E426E37D27C979C2C /* Pods-JSLayoutSizeFitExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JSLayoutSizeFitExampleTests.release.xcconfig"; path = "Target Support Files/Pods-JSLayoutSizeFitExampleTests/Pods-JSLayoutSizeFitExampleTests.release.xcconfig"; sourceTree = "<group>"; };
+		3DC3BEA167E18CBAC910F612 /* JSLayoutSizeFitExampleTests.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = JSLayoutSizeFitExampleTests.m; sourceTree = "<group>"; };
+		56EF4211FAFE69E4E897B3F0 /* JSLayoutSizeFitCacheBuilderTests.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = JSLayoutSizeFitCacheBuilderTests.m; sourceTree = "<group>"; };
+		62B8A2CD4AC98A455775D21A /* JSLayoutSizeFitCacheDictionaryTests.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = JSLayoutSizeFitCacheDictionaryTests.m; sourceTree = "<group>"; };
 		70E6FC13414633A0245DC442 /* Pods-JSLayoutSizeFitExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JSLayoutSizeFitExample.debug.xcconfig"; path = "Target Support Files/Pods-JSLayoutSizeFitExample/Pods-JSLayoutSizeFitExample.debug.xcconfig"; sourceTree = "<group>"; };
 		7A9507AE3050EE5B00049A86 /* JSLayoutSizeFitExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JSLayoutSizeFitExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A9507D63050EE9200049A86 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -36,7 +49,9 @@
 		7A9507F83050EF7600049A86 /* JSLayoutSizeFitExampleMacOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JSLayoutSizeFitExampleMacOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A9507F93050EF7600049A86 /* JSLayoutSizeFitExampleMacOSInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = JSLayoutSizeFitExampleMacOSInfo.plist; path = /Users/jiasong/Documents/Projects/JSLayoutSizeFit/Example/JSLayoutSizeFitExample/JSLayoutSizeFitExampleMacOSInfo.plist; sourceTree = "<absolute>"; };
 		84191C3CE2497FEB57984184 /* Pods_JSLayoutSizeFitExampleMacOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JSLayoutSizeFitExampleMacOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A894A06E3AFF5591235EA7B6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		B94B2662B2194C38202DA507 /* Pods-JSLayoutSizeFitExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JSLayoutSizeFitExample.release.xcconfig"; path = "Target Support Files/Pods-JSLayoutSizeFitExample/Pods-JSLayoutSizeFitExample.release.xcconfig"; sourceTree = "<group>"; };
+		C99FAD8FF90AF84351AFC06B /* Pods_JSLayoutSizeFitExampleTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JSLayoutSizeFitExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D2E196B3B0FC06D972B8304E /* Pods_JSLayoutSizeFitExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JSLayoutSizeFitExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		DBA663BBD50DCE11D5A1F316 /* Pods-JSLayoutSizeFitExampleMacOS.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JSLayoutSizeFitExampleMacOS.debug.xcconfig"; path = "Target Support Files/Pods-JSLayoutSizeFitExampleMacOS/Pods-JSLayoutSizeFitExampleMacOS.debug.xcconfig"; sourceTree = "<group>"; };
 		F439A82AC69479FD4C68854F /* Pods-JSLayoutSizeFitExampleMacOS.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JSLayoutSizeFitExampleMacOS.release.xcconfig"; path = "Target Support Files/Pods-JSLayoutSizeFitExampleMacOS/Pods-JSLayoutSizeFitExampleMacOS.release.xcconfig"; sourceTree = "<group>"; };
@@ -59,14 +74,33 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E9BFB83C8B5DEDE37BB35616 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE5FD6E423017CA895F0A008 /* Foundation.framework in Frameworks */,
+				0B5E223CDEBD5503276F554E /* Pods_JSLayoutSizeFitExampleTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		05018E24E39F569F3E40AF52 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				A894A06E3AFF5591235EA7B6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 		1CAD2B27AB396F7CE31A5655 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
 				D2E196B3B0FC06D972B8304E /* Pods_JSLayoutSizeFitExample.framework */,
 				84191C3CE2497FEB57984184 /* Pods_JSLayoutSizeFitExampleMacOS.framework */,
+				05018E24E39F569F3E40AF52 /* iOS */,
+				C99FAD8FF90AF84351AFC06B /* Pods_JSLayoutSizeFitExampleTests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -78,6 +112,8 @@
 				B94B2662B2194C38202DA507 /* Pods-JSLayoutSizeFitExample.release.xcconfig */,
 				DBA663BBD50DCE11D5A1F316 /* Pods-JSLayoutSizeFitExampleMacOS.debug.xcconfig */,
 				F439A82AC69479FD4C68854F /* Pods-JSLayoutSizeFitExampleMacOS.release.xcconfig */,
+				28F87B3E426E37D27C979C2C /* Pods-JSLayoutSizeFitExampleTests.release.xcconfig */,
+				07341E4996BA94093E9CC32A /* Pods-JSLayoutSizeFitExampleTests.debug.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -89,6 +125,7 @@
 				7A9507AF3050EE5B00049A86 /* Products */,
 				63D8B91F6C5B2D49F4AE2C1C /* Pods */,
 				1CAD2B27AB396F7CE31A5655 /* Frameworks */,
+				B8662282B20D7BC99FA6D166 /* Tests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -97,6 +134,7 @@
 			children = (
 				7A9507AE3050EE5B00049A86 /* JSLayoutSizeFitExample.app */,
 				7A9507F83050EF7600049A86 /* JSLayoutSizeFitExampleMacOS.app */,
+				0E5A61214AAFE9F702BA0D67 /* JSLayoutSizeFitExampleTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -130,6 +168,18 @@
 				7A9507DE3050EE9200049A86 /* ViewController.swift */,
 			);
 			path = Sources;
+			sourceTree = "<group>";
+		};
+		B8662282B20D7BC99FA6D166 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				3DC3BEA167E18CBAC910F612 /* JSLayoutSizeFitExampleTests.m */,
+				62B8A2CD4AC98A455775D21A /* JSLayoutSizeFitCacheDictionaryTests.m */,
+				56EF4211FAFE69E4E897B3F0 /* JSLayoutSizeFitCacheBuilderTests.m */,
+				00F6E1F91A5CC405B25F3F36 /* JSLayoutSizeFitMeasurementTests.m */,
+			);
+			name = Tests;
+			path = Tests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -177,6 +227,24 @@
 			productReference = 7A9507F83050EF7600049A86 /* JSLayoutSizeFitExampleMacOS.app */;
 			productType = "com.apple.product-type.application";
 		};
+		973ACDC4644564BEEA0776BD /* JSLayoutSizeFitExampleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D0234D20513456227278BB1 /* Build configuration list for PBXNativeTarget "JSLayoutSizeFitExampleTests" */;
+			buildPhases = (
+				ECD2D97A11EC2F3D8CB7748F /* [CP] Check Pods Manifest.lock */,
+				FB5C60DE899A9C42886FE6C6 /* Sources */,
+				E9BFB83C8B5DEDE37BB35616 /* Frameworks */,
+				A44567A2BCBECC1F7C58A1CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JSLayoutSizeFitExampleTests;
+			productName = JSLayoutSizeFitExampleTests;
+			productReference = 0E5A61214AAFE9F702BA0D67 /* JSLayoutSizeFitExampleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -207,6 +275,7 @@
 			targets = (
 				7A9507AD3050EE5B00049A86 /* JSLayoutSizeFitExample */,
 				7A9507EA3050EF7600049A86 /* JSLayoutSizeFitExampleMacOS */,
+				973ACDC4644564BEEA0776BD /* JSLayoutSizeFitExampleTests */,
 			);
 		};
 /* End PBXProject section */
@@ -232,6 +301,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A44567A2BCBECC1F7C58A1CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
@@ -243,13 +319,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-JSLayoutSizeFitExampleMacOS/Pods-JSLayoutSizeFitExampleMacOS-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-JSLayoutSizeFitExampleMacOS/Pods-JSLayoutSizeFitExampleMacOS-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -264,13 +336,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-JSLayoutSizeFitExample/Pods-JSLayoutSizeFitExample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-JSLayoutSizeFitExample/Pods-JSLayoutSizeFitExample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -285,13 +353,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-JSLayoutSizeFitExampleMacOS/Pods-JSLayoutSizeFitExampleMacOS-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-JSLayoutSizeFitExampleMacOS/Pods-JSLayoutSizeFitExampleMacOS-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -384,17 +448,35 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-JSLayoutSizeFitExample/Pods-JSLayoutSizeFitExample-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-JSLayoutSizeFitExample/Pods-JSLayoutSizeFitExample-resources-${CONFIGURATION}-output-files.xcfilelist",
 			);
-			outputPaths = (
-			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JSLayoutSizeFitExample/Pods-JSLayoutSizeFitExample-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		ECD2D97A11EC2F3D8CB7748F /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-JSLayoutSizeFitExampleTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -420,6 +502,17 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FB5C60DE899A9C42886FE6C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				151B4961545B22DF5E407231 /* JSLayoutSizeFitExampleTests.m in Sources */,
+				9518AC51D28F5F73D7930523 /* JSLayoutSizeFitCacheDictionaryTests.m in Sources */,
+				0333C7F5EF274C1BFDD941CD /* JSLayoutSizeFitCacheBuilderTests.m in Sources */,
+				1D903A68BFE3D16ECE5E0217 /* JSLayoutSizeFitMeasurementTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
@@ -442,6 +535,21 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		1B86F5BD1571D6E340FB8885 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 07341E4996BA94093E9CC32A /* Pods-JSLayoutSizeFitExampleTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cloudlessmoon.JSLayoutSizeFitExampleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TEST_HOST = "";
+			};
+			name = Debug;
+		};
 		7A9507C23050EE5C00049A86 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 70E6FC13414633A0245DC442 /* Pods-JSLayoutSizeFitExample.debug.xcconfig */;
@@ -563,7 +671,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -621,7 +729,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -699,9 +807,34 @@
 			};
 			name = Release;
 		};
+		86E314DCC4E98AF596F163D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 28F87B3E426E37D27C979C2C /* Pods-JSLayoutSizeFitExampleTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cloudlessmoon.JSLayoutSizeFitExampleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TEST_HOST = "";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		1D0234D20513456227278BB1 /* Build configuration list for PBXNativeTarget "JSLayoutSizeFitExampleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				86E314DCC4E98AF596F163D1 /* Release */,
+				1B86F5BD1571D6E340FB8885 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		7A9507A93050EE5B00049A86 /* Build configuration list for PBXProject "JSLayoutSizeFitExample" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

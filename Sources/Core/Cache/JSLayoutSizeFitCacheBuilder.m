@@ -18,6 +18,31 @@
 
 @implementation JSLayoutSizeFitCacheBuilder
 
+- (instancetype)init {
+    if (self = [super init]) {
+        _countLimit = 3000;
+    }
+    return self;
+}
+
+- (void)setCountLimit:(NSUInteger)countLimit {
+    if (_countLimit != countLimit) {
+        _countLimit = countLimit;
+        
+        [self.allSizeFitCaches enumerateKeysAndObjectsUsingBlock:^(NSValue *key, JSLayoutSizeFitCacheDictionary *value, BOOL *stop) {
+            value.countLimit = countLimit;
+        }];
+    }
+}
+
+- (NSUInteger)cachedValueCount {
+    __block NSUInteger count = 0;
+    [self.allSizeFitCaches enumerateKeysAndObjectsUsingBlock:^(NSValue *key, JSLayoutSizeFitCacheDictionary *value, BOOL *stop) {
+        count += value.count;
+    }];
+    return count;
+}
+
 - (BOOL)containsCacheKey:(id<NSCopying>)cacheKey inView:(__kindof UIView *)view {
     JSLayoutSizeFitCacheDictionary *cache = [self _fittingValueCacheInView:view];
     return [cache containsKey:cacheKey];
@@ -81,6 +106,7 @@
     JSLayoutSizeFitCacheDictionary *cache = [self.allSizeFitCaches objectForKey:key];
     if (!cache) {
         cache = [[JSLayoutSizeFitCacheDictionary alloc] init];
+        cache.countLimit = self.countLimit;
         [self.allSizeFitCaches setObject:cache forKey:key];
     }
     return cache;

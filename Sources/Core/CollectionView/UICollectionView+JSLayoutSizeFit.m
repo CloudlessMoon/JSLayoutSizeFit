@@ -48,7 +48,7 @@
 }
 
 - (CGSize)js_fittingSizeForCacheKey:(id<NSCopying>)cacheKey {
-    NSNumber *value = [self.js_fittingSizeCache valueForCacheKey:cacheKey inView:self];
+    NSValue *value = [self.js_fittingSizeCache valueForCacheKey:cacheKey inView:self];
     if (value) {
         return [value CGSizeValue];
     } else {
@@ -139,7 +139,7 @@
     
     CGSize resultSize = CGSizeZero;
     /// 只查一次缓存，避免 contains + get 重复查询
-    NSNumber *cachedValue = key != nil ? [self.js_fittingSizeCache valueForCacheKey:key inView:self] : nil;
+    NSValue *cachedValue = key != nil ? [self.js_fittingSizeCache valueForCacheKey:key inView:self] : nil;
     if (cachedValue) {
         resultSize = [cachedValue CGSizeValue];
     } else {
