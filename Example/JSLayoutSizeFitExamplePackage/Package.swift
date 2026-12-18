@@ -14,7 +14,7 @@ let package = Package(
     dependencies: [
         .package(path: "../.."),
         .package(url: "https://github.com/SimplyDanny/SwiftLintPlugins", .upToNextMinor(from: "0.65.1")),
-        .package(url: "https://github.com/LookInsideApp/LookInside-Release.git", .upToNextMinor(from: "1.2.0"))
+        .package(url: "https://github.com/LookInsideApp/LookInside-Release.git", .upToNextMajor(from: "1.0.0"))
     ],
     targets: [
         .target(name: "Default", dependencies: [

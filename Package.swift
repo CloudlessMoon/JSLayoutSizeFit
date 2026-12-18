@@ -13,13 +13,21 @@ let package = Package(
             name: "JSLayoutSizeFit",
             targets: ["JSLayoutSizeFit"]
         ),
+        .library(
+            name: "JSLayoutSizeFitCore",
+            targets: ["JSLayoutSizeFitCore"]
+        ),
+        .library(
+            name: "JSLayoutSizeFitExtensionForSwift",
+            targets: ["JSLayoutSizeFitCore", "JSLayoutSizeFitExtensionForSwift"]
+        ),
     ],
     dependencies: [
-        .package(url: "https://github.com/CloudlessMoon/JSCoreKit", .upToNextMinor(from: "3.0.0")),
+        .package(url: "https://github.com/CloudlessMoon/JSCoreKit", .upToNextMajor(from: "3.0.0")),
     ],
     targets: [
         .target(
-            name: "JSLayoutSizeFitObjC",
+            name: "JSLayoutSizeFitCore",
             dependencies: [
                 .product(name: "JSCoreKit", package: "JSCoreKit"),
             ],
@@ -32,11 +40,19 @@ let package = Package(
             ]
         ),
         .target(
-            name: "JSLayoutSizeFit",
+            name: "JSLayoutSizeFitExtensionForSwift",
             dependencies: [
-                .target(name: "JSLayoutSizeFitObjC")
+                .target(name: "JSLayoutSizeFitCore")
             ],
             path: "Sources/Swift"
+        ),
+        .target(
+            name: "JSLayoutSizeFit",
+            dependencies: [
+                .target(name: "JSLayoutSizeFitCore"),
+                .target(name: "JSLayoutSizeFitExtensionForSwift")
+            ],
+            path: "Sources/JSLayoutSizeFit"
         ),
     ],
     swiftLanguageModes: [.v5]
