@@ -7,6 +7,8 @@
 
 import UIKit
 
+import JSLayoutSizeFitObjC
+
 public extension LayoutSizeFitWrapper where Base: UITableView {
     
     var fittingHeightCache: JSLayoutSizeFitCache {

@@ -6,7 +6,7 @@
 //
 
 #import "JSLayoutSizeFitCacheBuilder.h"
-#import "JSCoreKit.h"
+#import <JSCoreKit/JSCoreKit.h>
 #import "JSLayoutSizeFitCacheDictionary.h"
 #import "UIScrollView+JSLayoutSizeFit_Private.h"
 

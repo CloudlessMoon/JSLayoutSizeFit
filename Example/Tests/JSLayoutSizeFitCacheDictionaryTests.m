@@ -6,7 +6,7 @@
 //
 
 #import <XCTest/XCTest.h>
-@import JSLayoutSizeFit;
+@import JSLayoutSizeFitObjC;
 
 @interface JSLayoutSizeFitCacheDictionaryTests : XCTestCase
 

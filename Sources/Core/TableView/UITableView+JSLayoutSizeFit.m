@@ -7,7 +7,7 @@
 //
 
 #import "UITableView+JSLayoutSizeFit.h"
-#import "JSCoreKit.h"
+#import <JSCoreKit/JSCoreKit.h>
 #import "JSLayoutSizeFitCache.h"
 #import "JSLayoutSizeFitCacheBuilder.h"
 #import "UIScrollView+JSLayoutSizeFit_Private.h"

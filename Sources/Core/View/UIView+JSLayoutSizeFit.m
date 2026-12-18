@@ -7,7 +7,7 @@
 
 #import "UIView+JSLayoutSizeFit.h"
 #import "UIView+JSLayoutSizeFit_Private.h"
-#import "JSCoreKit.h"
+#import <JSCoreKit/JSCoreKit.h>
 
 @implementation UIView (JSLayoutSizeFit)
 

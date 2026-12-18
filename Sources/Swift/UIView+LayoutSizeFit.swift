@@ -7,6 +7,8 @@
 
 import UIKit
 
+import JSLayoutSizeFitObjC
+
 public extension LayoutSizeFitWrapper where Base: UIView {
     
     var isUseFrameLayout: Bool {
