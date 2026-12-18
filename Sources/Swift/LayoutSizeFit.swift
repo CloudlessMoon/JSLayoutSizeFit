@@ -5,7 +5,6 @@
 //  Created by jiasong on 2021/1/13.
 //
 
-import Foundation
 import UIKit
 
 public struct LayoutSizeFitWrapper<Base> {

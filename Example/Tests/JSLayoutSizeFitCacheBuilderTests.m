@@ -7,7 +7,7 @@
 
 #import <UIKit/UIKit.h>
 #import <XCTest/XCTest.h>
-@import JSLayoutSizeFitObjC;
+#import <JSLayoutSizeFit/JSLayoutSizeFit.h>
 
 @interface JSLayoutSizeFitCacheBuilderTests : XCTestCase
 

@@ -6,7 +6,7 @@
 //
 
 #import <XCTest/XCTest.h>
-@import JSLayoutSizeFitObjC;
+#import <JSLayoutSizeFit/JSLayoutSizeFit.h>
 
 @interface JSLayoutSizeFitExampleTests : XCTestCase
 

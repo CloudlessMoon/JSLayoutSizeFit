@@ -7,7 +7,7 @@
 
 #import <UIKit/UIKit.h>
 #import <XCTest/XCTest.h>
-@import JSLayoutSizeFitObjC;
+#import <JSLayoutSizeFit/JSLayoutSizeFit.h>
 
 static NSUInteger JSLayoutSizeFitTestsReusableViewSizeThatFitsCount = 0;
 static NSUInteger JSLayoutSizeFitTestsCellSizeThatFitsCount = 0;
