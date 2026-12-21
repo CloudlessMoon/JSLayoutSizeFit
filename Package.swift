@@ -27,6 +27,14 @@ let package = Package(
     ],
     targets: [
         .target(
+            name: "JSLayoutSizeFit",
+            dependencies: [
+                .target(name: "JSLayoutSizeFitCore"),
+                .target(name: "JSLayoutSizeFitExtensionForSwift")
+            ],
+            path: "Sources/JSLayoutSizeFit"
+        ),
+        .target(
             name: "JSLayoutSizeFitCore",
             dependencies: [
                 .product(name: "JSCoreKit", package: "JSCoreKit"),
@@ -45,14 +53,6 @@ let package = Package(
                 .target(name: "JSLayoutSizeFitCore")
             ],
             path: "Sources/Swift"
-        ),
-        .target(
-            name: "JSLayoutSizeFit",
-            dependencies: [
-                .target(name: "JSLayoutSizeFitCore"),
-                .target(name: "JSLayoutSizeFitExtensionForSwift")
-            ],
-            path: "Sources/JSLayoutSizeFit"
         ),
     ],
     swiftLanguageModes: [.v5]
