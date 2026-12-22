@@ -18,7 +18,9 @@ let package = Package(
     ],
     targets: [
         .target(name: "Default", dependencies: [
-            .product(name: "JSLayoutSizeFit", package: "JSLayoutSizeFit")
+            .product(name: "JSLayoutSizeFit", package: "JSLayoutSizeFit"),
+            .product(name: "JSLayoutSizeFitTableView", package: "JSLayoutSizeFit"),
+            .product(name: "JSLayoutSizeFitCollectionView", package: "JSLayoutSizeFit")
         ]),
         .target(
             name: "Debug",

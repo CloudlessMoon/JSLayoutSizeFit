@@ -7,7 +7,7 @@
 
 import UIKit
 
-import JSLayoutSizeFitCore
+import JSLayoutSizeFitCoreObjC
 
 public extension LayoutSizeFitWrapper where Base: UIView {
     

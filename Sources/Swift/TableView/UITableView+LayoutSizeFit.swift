@@ -8,6 +8,8 @@
 import UIKit
 
 import JSLayoutSizeFitCore
+import JSLayoutSizeFitCoreObjC
+import JSLayoutSizeFitTableViewObjC
 
 public extension LayoutSizeFitWrapper where Base: UITableView {
     

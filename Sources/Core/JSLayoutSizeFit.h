@@ -13,8 +13,6 @@
 #import <JSLayoutSizeFit/JSLayoutSizeFitCacheDictionary.h>
 #import <JSLayoutSizeFit/NSIndexPath+JSLayoutSizeFitKey.h>
 #import <JSLayoutSizeFit/UIScrollView+JSLayoutSizeFit.h>
-#import <JSLayoutSizeFit/UITableView+JSLayoutSizeFit.h>
-#import <JSLayoutSizeFit/UICollectionView+JSLayoutSizeFit.h>
 #import <JSLayoutSizeFit/UIView+JSLayoutSizeFit.h>
 
 #endif /* JSLayoutSizeFit_h */

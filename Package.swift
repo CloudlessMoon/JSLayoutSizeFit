@@ -18,8 +18,12 @@ let package = Package(
             targets: ["JSLayoutSizeFitCore"]
         ),
         .library(
-            name: "JSLayoutSizeFitExtensionForSwift",
-            targets: ["JSLayoutSizeFitCore", "JSLayoutSizeFitExtensionForSwift"]
+            name: "JSLayoutSizeFitTableView",
+            targets: ["JSLayoutSizeFitTableView"]
+        ),
+        .library(
+            name: "JSLayoutSizeFitCollectionView",
+            targets: ["JSLayoutSizeFitCollectionView"]
         ),
     ],
     dependencies: [
@@ -29,13 +33,12 @@ let package = Package(
         .target(
             name: "JSLayoutSizeFit",
             dependencies: [
-                .target(name: "JSLayoutSizeFitCore"),
-                .target(name: "JSLayoutSizeFitExtensionForSwift")
+                .target(name: "JSLayoutSizeFitCore")
             ],
-            path: "Sources/JSLayoutSizeFit"
+            path: "Sources/Umbrella"
         ),
         .target(
-            name: "JSLayoutSizeFitCore",
+            name: "JSLayoutSizeFitCoreObjC",
             dependencies: [
                 .product(name: "JSCoreKit", package: "JSCoreKit"),
             ],
@@ -43,16 +46,57 @@ let package = Package(
             cSettings: [
                 // 公开头都在 include/JSLayoutSizeFit/ 下，消费方按 <JSLayoutSizeFit/名> 引用；自己的 .m 仍按平铺名引头，靠这条搜索路径找到
                 .headerSearchPath("include/JSLayoutSizeFit"),
-                // TableView/、CollectionView/ 下的 .m 用引号引 _Private/ 里的私有头，靠这条搜索路径找到
                 .headerSearchPath("_Private")
             ]
         ),
         .target(
-            name: "JSLayoutSizeFitExtensionForSwift",
+            name: "JSLayoutSizeFitCore",
             dependencies: [
-                .target(name: "JSLayoutSizeFitCore")
+                .target(name: "JSLayoutSizeFitCoreObjC")
             ],
-            path: "Sources/Swift"
+            path: "Sources/Swift/Core"
+        ),
+        .target(
+            name: "JSLayoutSizeFitTableViewObjC",
+            dependencies: [
+                .target(name: "JSLayoutSizeFitCoreObjC"),
+                .product(name: "JSCoreKit", package: "JSCoreKit"),
+            ],
+            path: "Sources/TableView",
+            cSettings: [
+                .headerSearchPath("../Core/include/JSLayoutSizeFit"),
+                .headerSearchPath("../Core/_Private")
+            ]
+        ),
+        .target(
+            name: "JSLayoutSizeFitTableView",
+            dependencies: [
+                .target(name: "JSLayoutSizeFitCore"),
+                .target(name: "JSLayoutSizeFitCoreObjC"),
+                .target(name: "JSLayoutSizeFitTableViewObjC"),
+            ],
+            path: "Sources/Swift/TableView"
+        ),
+        .target(
+            name: "JSLayoutSizeFitCollectionViewObjC",
+            dependencies: [
+                .target(name: "JSLayoutSizeFitCoreObjC"),
+                .product(name: "JSCoreKit", package: "JSCoreKit"),
+            ],
+            path: "Sources/CollectionView",
+            cSettings: [
+                .headerSearchPath("../Core/include/JSLayoutSizeFit"),
+                .headerSearchPath("../Core/_Private")
+            ]
+        ),
+        .target(
+            name: "JSLayoutSizeFitCollectionView",
+            dependencies: [
+                .target(name: "JSLayoutSizeFitCore"),
+                .target(name: "JSLayoutSizeFitCoreObjC"),
+                .target(name: "JSLayoutSizeFitCollectionViewObjC"),
+            ],
+            path: "Sources/Swift/CollectionView"
         ),
     ],
     swiftLanguageModes: [.v5]

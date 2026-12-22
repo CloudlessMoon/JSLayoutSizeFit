@@ -8,6 +8,8 @@
 import UIKit
 
 import JSLayoutSizeFitCore
+import JSLayoutSizeFitCoreObjC
+import JSLayoutSizeFitCollectionViewObjC
 
 public extension LayoutSizeFitWrapper where Base: UICollectionView {
     
